@@ -54,7 +54,7 @@
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
     "webpack": "^5.109.2",
-    "webpack-cli": "^7.0.3"
+    "webpack-cli": "^8.0.0"
   },
   "dependencies": {
     "@fingerprintjs/fingerprintjs": "^5.2.0",
